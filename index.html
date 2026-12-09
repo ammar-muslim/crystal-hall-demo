@@ -74,7 +74,7 @@
 
   /* facts bar */
   .facts{background:var(--green);color:var(--ivory)}
-  .facts .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0;padding-block:0}
+  .facts .wrap{display:grid;grid-template-columns:repeat(2,1fr);gap:0;padding-block:0}
   .fact{padding:26px 22px;border-inline-start:1px solid rgba(247,243,236,.14)}
   .fact:first-child{border-inline-start:0}
   .fact b{display:block;font-family:'Marcellus',serif;font-size:1.25rem;color:var(--gold-soft);margin-bottom:4px}
@@ -181,14 +181,20 @@
     .hero{padding-block:70px}
     .logo span{display:none}
   }
+
+  .unofficial-note{background:#7a1f1a;color:#fff;text-align:center;font-weight:700;
+    font-size:.92rem;line-height:1.7;padding:11px 18px;border-bottom:2px solid #4a1210;position:relative;z-index:70}
+  .unofficial-note b{font-weight:800}
 </style>
 </head>
 <body>
+<div class="unofficial-note" role="note">هذا نموذج تصميم غير رسمي أُعد لعرض فكرة الموقع ولا يتبع المؤسسة ولا يمثلها.</div>
+
 
 <div class="topbar">
   <div class="wrap">
     <span>الرياض · حي نمار · الطريق الدائري الجنوبي الفرعي</span>
-    <span><a href="tel:+966535550081">للحجز: ٠٥٣ ٥٥٥ ٠٠٨١</a></span>
+    <span>الهاتف: ٠٥٣ ٥٥٥ ٠٠٨١</span>
   </div>
 </div>
 
@@ -209,7 +215,7 @@
       <a href="#faq">أسئلة</a>
       <a href="#location">الموقع</a>
     </nav>
-    <a class="btn btn-dark" href="https://wa.me/966535550081?text=السلام عليكم، أبغى أعرف عن حجز قاعة كريستال" target="_blank" rel="noopener">احجز موعد معاينة</a>
+    <a class="btn btn-dark" href="#" onclick="return false">احجز موعد معاينة</a>
     <button class="burger" id="burger" aria-label="القائمة" aria-expanded="false"><i></i><i></i><i></i></button>
   </div>
   <div class="drawer" id="drawer">
@@ -230,7 +236,7 @@
       <h1>ليلتك تستاهل قاعة تليق فيها</h1>
       <p>قاعة كريستال في حي نمار على الدائري الجنوبي. قسم للرجال وقسم للنساء وصالة طعام، وضيافة وتنسيق من فريق القاعة من أول الترتيبات لآخر ضيف.</p>
       <div class="acts">
-        <a class="btn btn-gold" href="https://wa.me/966535550081?text=السلام عليكم، أبغى أحجز معاينة لقاعة كريستال" target="_blank" rel="noopener">احجز معاينة</a>
+        <a class="btn btn-gold" href="#" onclick="return false">احجز معاينة</a>
         <a class="btn btn-line" href="#halls">شوف القاعات</a>
       </div>
     </div>
@@ -239,9 +245,7 @@
   <div class="facts">
     <div class="wrap">
       <div class="fact"><b>قسمين منفصلين</b><span>رجال ونساء، كل قسم بمدخله</span></div>
-      <div class="fact"><b>١٠٠ – ٢٥٠ ضيف</b><span>سعة كل قسم تقريبًا</span></div>
       <div class="fact"><b>صالة طعام</b><span>بوفيه عشاء وقهوة وشاي</span></div>
-      <div class="fact"><b>١ ظهرًا – ١١ مساءً</b><span>مواعيد الاستقبال والحفلات</span></div>
     </div>
   </div>
 
@@ -323,8 +327,8 @@
         <div>
           <div class="head reveal">
             <span class="kicker">المعرض</span>
-            <h2>شوف القاعة قبل تحجز</h2>
-            <p>الصور من القاعة، وأفضل شي تشوفها على الطبيعة. نستقبلك للمعاينة في أي يوم من ١ ظهرًا لين ١١ مساءً.</p>
+            <h2>شكل الصفحة مع صور القاعة</h2>
+            <p>الصور توضيحية للتصميم وليست صور القاعة.</p>
           </div>
           <div class="gal2 reveal">
             <figure><img src="5-h-hero.jpg" alt="القاعة الرئيسية"></figure>
@@ -334,52 +338,20 @@
         </div>
         <aside class="panel reveal">
           <span class="kicker" style="color:var(--gold-soft)">الحجز</span>
-          <h2>قول لنا التاريخ وعدد الضيوف</h2>
-          <p>نرد عليك بالمتاح والسعر، ونحدد لك موعد معاينة. الحجز يكون بعد المعاينة والتأكيد.</p>
+          <h2>شكل نموذج الحجز</h2>
+          <p>هذا نموذج للتصميم فقط، والحجز الفعلي يكون مع القاعة مباشرة.</p>
           <div class="rows">
-            <div class="row"><b>التواريخ</b><span>المواسم تنحجز بدري، خصوصًا الخميس والجمعة والأعياد</span></div>
-            <div class="row"><b>السعة</b><span>من ١٠٠ إلى ٢٥٠ ضيف تقريبًا لكل قسم</span></div>
             <div class="row"><b>المناسبات</b><span>زفاف، ملكة، تخرج، أعياد ميلاد، مناسبات عائلية واجتماعات</span></div>
-            <div class="row"><b>المعاينة</b><span>يوميًا من ١ ظهرًا إلى ١١ مساءً</span></div>
           </div>
           <div style="margin-top:28px;display:flex;gap:10px;flex-wrap:wrap">
-            <a class="btn btn-gold" href="https://wa.me/966535550081?text=السلام عليكم، أبغى أحجز قاعة كريستال. التاريخ: %D8%8C عدد الضيوف:" target="_blank" rel="noopener">واتساب الحجز</a>
-            <a class="btn btn-line" href="tel:+966535550081">اتصال</a>
+            <a class="btn btn-gold" href="#" onclick="return false">واتساب الحجز</a>
+            <a class="btn btn-line" href="#" onclick="return false">اتصال</a>
           </div>
         </aside>
       </div>
     </div>
   </section>
 
-  <section id="reviews">
-    <div class="wrap">
-      <div class="head reveal">
-        <span class="kicker">التقييمات</span>
-        <h2>كلام الضيوف عن القاعة</h2>
-        <div class="score">
-          <b>٤٫٣</b>
-          <span>من أكثر من ألف تقييم على خرائط جوجل — قاعة كريستال للإحتفالات والمناسبات</span>
-        </div>
-      </div>
-      <div class="revs">
-        <div class="rev reveal">
-          <div class="stars">★★★★★</div>
-          <p>«القاعة تجنن وحلوة ونظيفة وخدماتها فندقية، والبوفيه شغل نظيف ولذيذ وفخم، وطاقم العمل كلهم من أروع ما يكون أخلاق وذوق وابتسامة»</p>
-          <cite>تقييم على خرائط جوجل</cite>
-        </div>
-        <div class="rev reveal">
-          <div class="stars">★★★★★</div>
-          <p>«الخدمة ممتازة جدًا والصبابين متواجدين، وكل شوي أحد يجي يقهويك، وطعم القهوة مميز غير الشاي والنعناع والعصير»</p>
-          <cite>تقييم على خرائط جوجل</cite>
-        </div>
-        <div class="rev reveal">
-          <div class="stars">★★★★★</div>
-          <p>«حجزت عندهم وكانوا يبيضون الوجه من فخامة القاعة والتعامل والعشاء والقهوة، وتنسيق القاعة رائع ويتقبلون التعديلات بصدر رحب»</p>
-          <cite>تقييم على خرائط جوجل</cite>
-        </div>
-      </div>
-    </div>
-  </section>
 
   <section id="faq">
     <div class="wrap faq">
@@ -388,21 +360,9 @@
         <h2>قبل ما تحجز</h2>
       </div>
       <div class="reveal">
-        <details open>
-          <summary>كم عدد الضيوف اللي تستوعبهم القاعة؟</summary>
-          <p>حوالي ١٠٠ إلى ٢٥٠ ضيف لكل قسم، والصالة تناسب المناسبات العائلية والمختصرة أكثر من الأعراس الكبيرة جدًا. قول لنا العدد ونحدد لك القسم المناسب.</p>
-        </details>
         <details>
           <summary>هل قسم الرجال وقسم النساء منفصلين؟</summary>
           <p>نعم، قسمين منفصلين بمداخل مستقلة، وصالة طعام تُجهز وتُنظف بين الأقسام.</p>
-        </details>
-        <details>
-          <summary>هل التصوير والدي جي مسموح من خارج القاعة؟</summary>
-          <p>القاعة تنسق معك بخصوص التصوير والدي جي. كلمنا على واتساب وقول لنا احتياجك ونوضح لك الشروط.</p>
-        </details>
-        <details>
-          <summary>كيف أحجز وكيف أدفع؟</summary>
-          <p>الحجز يكون بعد المعاينة وتأكيد التاريخ. الدفعة وموعدها يتفق عليها وقت الحجز، وكل شي يوثق في ورقة الحجز.</p>
         </details>
         <details>
           <summary>هل فيه مواقف للسيارات؟</summary>
@@ -420,23 +380,22 @@
         <p>حي نمار، على الطريق الدائري الجنوبي الفرعي، قبل قصر الفيصل وقريب من بحيرة سد نمار.</p>
         <div class="rows">
           <div class="row"><b>العنوان</b><span>الرياض — حي نمار — الطريق الدائري الجنوبي الفرعي</span></div>
-          <div class="row"><b>الجوال</b><span><a href="tel:+966535550081">٠٥٣ ٥٥٥ ٠٠٨١</a> (اتصال وواتساب)</span></div>
-          <div class="row"><b>المواعيد</b><span>يوميًا من ١:٠٠ ظهرًا إلى ١١:٠٠ مساءً</span></div>
-          <div class="row"><b>الإيميل</b><span><a href="mailto:afqalmkarm@gmail.com">afqalmkarm@gmail.com</a></span></div>
+          <div class="row"><b>الجوال</b><span><a href="#" onclick="return false">٠٥٣ ٥٥٥ ٠٠٨١</a> (اتصال وواتساب)</span></div>
+          <div class="row"><b>الإيميل</b><span><a href="#" onclick="return false">afqalmkarm@gmail.com</a></span></div>
         </div>
         <div style="margin-top:28px;display:flex;gap:10px;flex-wrap:wrap">
-          <a class="btn btn-gold" href="https://wa.me/966535550081?text=السلام عليكم، أبغى أستفسر عن حجز قاعة كريستال" target="_blank" rel="noopener">راسلنا واتساب</a>
-          <a class="btn btn-line" href="https://maps.google.com/?q=%D9%82%D8%A7%D8%B9%D8%A9+%D9%83%D8%B1%D9%8A%D8%B3%D8%AA%D8%A7%D9%84+%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6+%D9%86%D9%85%D8%A7%D8%B1" target="_blank" rel="noopener">افتح الموقع على الخريطة</a>
+          <a class="btn btn-gold" href="#" onclick="return false">راسلنا واتساب</a>
+          <a class="btn btn-line" href="#" onclick="return false">افتح الموقع على الخريطة</a>
         </div>
       </div>
       <div class="mapbox">
         <b>قبل ما تجي</b>
         <span>
-          القاعة على الدائري الجنوبي الفرعي بحي نمار، والدخول من الشارع الرئيسي.
-          اتصل قبل المعاينة عشان نتأكد إن القاعة فاضية وما فيها مناسبة.
+          القاعة على الدائري الجنوبي الفرعي بحي نمار حسب البيانات المنشورة عنها.
+          الصفحة نموذج للتصميم فقط.
         </span>
         <div style="margin-top:18px">
-          <a class="btn btn-line" href="tel:+966535550081">اتصل الآن</a>
+          <a class="btn btn-line" href="#" onclick="return false">اتصل الآن</a>
         </div>
       </div>
     </div>
@@ -450,7 +409,7 @@
   </div>
 </footer>
 
-<a class="float-wa" href="https://wa.me/966535550081?text=السلام عليكم، أبغى أستفسر عن قاعة كريستال" target="_blank" rel="noopener" aria-label="واتساب">
+<a class="float-wa" href="#" onclick="return false" aria-label="واتساب">
   <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.8 14.03c-.24.68-1.4 1.3-1.93 1.35-.53.05-1.02.24-3.45-.72-2.93-1.16-4.77-4.18-4.91-4.37-.14-.19-1.16-1.55-1.16-2.95s.73-2.09 1-2.38c.26-.29.58-.36.77-.36.19 0 .38 0 .55.01.18.01.41-.07.64.49.24.58.8 1.98.87 2.12.07.14.12.31.02.5-.1.19-.15.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.29-.12.58.17.29.75 1.23 1.6 1.99 1.1.98 2.02 1.28 2.31 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.64-.14.26.1 1.66.78 1.94.92.29.14.48.21.55.33.07.12.07.7-.17 1.38z"/></svg>
 </a>
 
