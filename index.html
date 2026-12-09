@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.className += ' js';</script>
+<title>قاعة كريستال للإحتفالات والمناسبات | الرياض – حي نمار</title>
+<meta name="description" content="قاعة كريستال للاحتفالات والمناسبات بالرياض، حي نمار على الطريق الدائري الجنوبي. قسم رجال وقسم نساء وصالة طعام، ضيافة وبوفيه وتنسيق، وحجوزات الزفاف والملكة والمناسبات.">
+<meta property="og:title" content="قاعة كريستال للإحتفالات والمناسبات">
+<meta property="og:description" content="قسم رجال وقسم نساء وصالة طعام، على الدائري الجنوبي بحي نمار.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --green:#0f2f26;
+    --green-2:#0a231c;
+    --gold:#c8a86b;
+    --gold-soft:#e2cb9b;
+    --ivory:#f7f3ec;
+    --ink:#14201c;
+    --line:rgba(15,47,38,.14);
+    --max:1200px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--ivory);color:var(--ink);font-family:'Tajawal',system-ui,sans-serif;line-height:1.85;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-family:'Marcellus','Amiri',serif;font-weight:400;line-height:1.35;margin:0;letter-spacing:.01em}
+  p{margin:0}
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%}
+  .wrap{max-width:var(--max);margin-inline:auto;padding-inline:22px}
+  .kicker{display:block;font-size:.8rem;letter-spacing:.18em;color:var(--gold);margin-bottom:12px;font-weight:500}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:15px 30px;border-radius:2px;
+    font-weight:500;font-size:.96rem;transition:.2s;border:1px solid transparent;cursor:pointer;letter-spacing:.02em}
+  .btn-gold{background:var(--gold);color:#20180c}
+  .btn-gold:hover{background:var(--gold-soft)}
+  .btn-line{border-color:rgba(247,243,236,.45);color:var(--ivory)}
+  .btn-line:hover{background:rgba(247,243,236,.1)}
+  .btn-dark{background:var(--green);color:var(--ivory)}
+  .btn-dark:hover{background:var(--green-2)}
+
+  /* top */
+  .topbar{background:var(--green-2);color:rgba(247,243,236,.75);font-size:.78rem}
+  .topbar .wrap{display:flex;justify-content:space-between;gap:14px;padding-block:9px;flex-wrap:wrap}
+  .topbar a:hover{color:var(--gold-soft)}
+  header{position:sticky;top:0;z-index:40;background:rgba(247,243,236,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:78px;gap:16px}
+  .logo{display:flex;align-items:center;gap:12px}
+  .logo-mark{width:40px;height:40px;border:1px solid var(--gold);display:grid;place-items:center;
+    font-family:'Marcellus',serif;color:var(--green);font-size:1.1rem}
+  .logo b{font-family:'Marcellus',serif;font-size:1.1rem;font-weight:400;display:block;line-height:1.2}
+  .logo span{font-size:.7rem;color:rgba(20,32,28,.6);letter-spacing:.08em}
+  .menu{display:flex;gap:24px;font-size:.92rem;color:rgba(20,32,28,.78)}
+  .menu a:hover{color:var(--green)}
+  .nav .btn{padding:12px 22px;font-size:.88rem}
+  .burger{display:none;width:44px;height:44px;border:1px solid var(--line);background:none;border-radius:2px}
+  .burger i{display:block;width:18px;height:1.5px;background:var(--green);margin:4px auto}
+  .drawer{display:none;background:var(--ivory);border-top:1px solid var(--line)}
+  .drawer.open{display:block}
+  .drawer a{display:block;padding:13px 22px;border-bottom:1px solid var(--line);font-size:.95rem}
+
+  /* hero */
+  .hero{position:relative;min-height:min(88vh,760px);display:grid;place-items:center;text-align:center;
+    color:var(--ivory);overflow:hidden;padding-block:90px}
+  .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+  .hero::after{content:"";position:absolute;inset:0;z-index:-1;
+    background:linear-gradient(180deg,rgba(10,35,28,.72),rgba(10,35,28,.45) 45%,rgba(10,35,28,.88))}
+  .hero h1{font-size:clamp(2.1rem,5vw,4rem);max-width:20ch;margin-inline:auto}
+  .hero p{max-width:52ch;margin:20px auto 0;color:rgba(247,243,236,.82);font-size:clamp(.98rem,1.5vw,1.12rem)}
+  .hero .acts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:34px}
+  .hero-rule{width:60px;height:1px;background:var(--gold);margin:0 auto 26px}
+
+  /* facts bar */
+  .facts{background:var(--green);color:var(--ivory)}
+  .facts .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0;padding-block:0}
+  .fact{padding:26px 22px;border-inline-start:1px solid rgba(247,243,236,.14)}
+  .fact:first-child{border-inline-start:0}
+  .fact b{display:block;font-family:'Marcellus',serif;font-size:1.25rem;color:var(--gold-soft);margin-bottom:4px}
+  .fact span{font-size:.84rem;color:rgba(247,243,236,.72);line-height:1.6}
+
+  section{padding-block:clamp(56px,7vw,100px)}
+  .head{max-width:60ch;margin-bottom:clamp(28px,4vw,50px)}
+  .head h2{font-size:clamp(1.7rem,3.4vw,2.6rem)}
+  .head p{color:rgba(20,32,28,.7);margin-top:14px}
+
+  /* sections (halls) */
+  .halls{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .hall{border:1px solid var(--line);background:#fff;display:flex;flex-direction:column}
+  .hall img{aspect-ratio:4/3;object-fit:cover;width:100%}
+  .hall-body{padding:24px 22px 26px}
+  .hall-body h3{font-size:1.22rem;margin-bottom:8px}
+  .hall-body p{font-size:.92rem;color:rgba(20,32,28,.68)}
+  .hall-tag{display:inline-block;font-size:.72rem;letter-spacing:.12em;color:var(--gold);margin-bottom:10px}
+
+  /* services */
+  .services{background:#fff;border-block:1px solid var(--line)}
+  .srv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line)}
+  .srv{background:#fff;padding:30px 26px}
+  .srv h3{font-size:1.05rem;margin-bottom:8px;display:flex;align-items:center;gap:10px}
+  .srv h3 svg{flex:0 0 auto;color:var(--gold)}
+  .srv p{font-size:.9rem;color:rgba(20,32,28,.66)}
+
+  /* split: booking + gallery */
+  .split{display:grid;grid-template-columns:1.15fr .85fr;gap:46px;align-items:start}
+  .gal2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .gal2 figure{margin:0;overflow:hidden}
+  .gal2 figure:first-child{grid-column:span 2}
+  .gal2 img{width:100%;height:100%;object-fit:cover;aspect-ratio:16/10;transition:transform .7s ease}
+  .gal2 figure:hover img{transform:scale(1.04)}
+  .panel{background:var(--green);color:var(--ivory);padding:clamp(26px,3.6vw,42px)}
+  .panel h2{font-size:clamp(1.5rem,2.6vw,2rem);color:#fff}
+  .panel p{color:rgba(247,243,236,.78);margin-top:12px;font-size:.95rem}
+  .panel .rows{margin-top:26px;display:grid;gap:14px}
+  .panel .row{display:flex;gap:12px;align-items:flex-start;font-size:.9rem;color:rgba(247,243,236,.85);
+    padding-bottom:14px;border-bottom:1px solid rgba(247,243,236,.14)}
+  .panel .row:last-child{border-bottom:0;padding-bottom:0}
+  .panel .row b{color:var(--gold-soft);font-weight:500;flex:0 0 auto;min-width:74px}
+
+  /* reviews */
+  .revs{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .rev{background:#fff;border:1px solid var(--line);padding:26px}
+  .stars{color:var(--gold);letter-spacing:.12em;font-size:.9rem;margin-bottom:12px}
+  .rev p{font-size:.95rem;color:rgba(20,32,28,.8);line-height:1.9}
+  .rev cite{display:block;margin-top:14px;font-size:.78rem;color:rgba(20,32,28,.5);font-style:normal}
+  .score{display:flex;align-items:center;gap:16px;margin-bottom:26px;flex-wrap:wrap}
+  .score b{font-family:'Marcellus',serif;font-size:2.4rem;line-height:1;color:var(--green)}
+  .score span{font-size:.85rem;color:rgba(20,32,28,.6);max-width:30ch}
+
+  /* faq */
+  .faq{max-width:820px}
+  details{border-bottom:1px solid var(--line);padding:18px 0}
+  details summary{cursor:pointer;font-weight:500;font-size:1rem;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center}
+  details summary::-webkit-details-marker{display:none}
+  details summary::after{content:"+";color:var(--gold);font-size:1.3rem;line-height:1}
+  details[open] summary::after{content:"–"}
+  details p{margin-top:12px;color:rgba(20,32,28,.7);font-size:.93rem}
+
+  /* location */
+  .loc{background:var(--green-2);color:var(--ivory)}
+  .loc .wrap{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;padding-block:clamp(50px,6vw,84px)}
+  .loc h2{font-size:clamp(1.6rem,3vw,2.3rem);color:#fff}
+  .loc p{color:rgba(247,243,236,.75);margin-top:14px}
+  .loc .rows{margin-top:26px;display:grid;gap:16px}
+  .loc .row{display:flex;gap:12px;font-size:.92rem;color:rgba(247,243,236,.85)}
+  .loc .row b{color:var(--gold-soft);font-weight:500;min-width:80px;flex:0 0 auto}
+  .mapbox{border:1px solid rgba(247,243,236,.2);padding:22px;background:rgba(247,243,236,.04)}
+  .mapbox b{display:block;font-family:'Marcellus',serif;color:var(--gold-soft);font-size:1.1rem;margin-bottom:8px}
+  .mapbox span{font-size:.88rem;color:rgba(247,243,236,.72);line-height:1.9}
+
+  footer{background:#071a15;color:rgba(247,243,236,.55);font-size:.8rem;padding-block:26px}
+  .foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+  .float-wa{position:fixed;inset-inline-start:20px;bottom:20px;z-index:60;width:56px;height:56px;border-radius:50%;
+    background:#1f7a4d;color:#fff;display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(0,0,0,.5)}
+  .float-wa:hover{transform:scale(1.05)}
+
+  html.js .reveal{opacity:0;transform:translateY(16px)}
+  .reveal{transition:opacity .8s ease,transform .8s ease}
+  html.js .reveal.in{opacity:1;transform:none}
+
+  @media (max-width:980px){
+    .menu{display:none}
+    .burger{display:block}
+    .halls{grid-template-columns:1fr}
+    .srv-grid{grid-template-columns:1fr 1fr}
+    .split{grid-template-columns:1fr;gap:34px}
+    .revs{grid-template-columns:1fr}
+    .loc .wrap{grid-template-columns:1fr}
+    .facts .wrap{grid-template-columns:1fr 1fr}
+    .fact:nth-child(3){border-inline-start:0}
+    .fact{border-top:1px solid rgba(247,243,236,.14)}
+    .fact:nth-child(1),.fact:nth-child(2){border-top:0}
+  }
+  @media (max-width:600px){
+    .srv-grid{grid-template-columns:1fr}
+    .gal2{grid-template-columns:1fr}
+    .gal2 figure:first-child{grid-column:auto}
+    .topbar .wrap{justify-content:center;font-size:.74rem}
+    .hero{padding-block:70px}
+    .logo span{display:none}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>الرياض · حي نمار · الطريق الدائري الجنوبي الفرعي</span>
+    <span><a href="tel:+966535550081">للحجز: ٠٥٣ ٥٥٥ ٠٠٨١</a></span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top">
+      <span class="logo-mark">C</span>
+      <span>
+        <b>قاعة كريستال</b>
+        <span>للإحتفالات والمناسبات</span>
+      </span>
+    </a>
+    <nav class="menu">
+      <a href="#halls">القاعات</a>
+      <a href="#services">الخدمات</a>
+      <a href="#gallery">المعرض</a>
+      <a href="#reviews">التقييمات</a>
+      <a href="#faq">أسئلة</a>
+      <a href="#location">الموقع</a>
+    </nav>
+    <a class="btn btn-dark" href="https://wa.me/966535550081?text=السلام عليكم، أبغى أعرف عن حجز قاعة كريستال" target="_blank" rel="noopener">احجز موعد معاينة</a>
+    <button class="burger" id="burger" aria-label="القائمة" aria-expanded="false"><i></i><i></i><i></i></button>
+  </div>
+  <div class="drawer" id="drawer">
+    <a href="#halls">القاعات</a>
+    <a href="#services">الخدمات</a>
+    <a href="#gallery">المعرض</a>
+    <a href="#reviews">التقييمات</a>
+    <a href="#faq">أسئلة</a>
+    <a href="#location">الموقع</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <img src="5-h-hero.jpg" alt="قاعة كريستال للإحتفالات — القاعة الرئيسية">
+    <div class="wrap">
+      <div class="hero-rule"></div>
+      <h1>ليلتك تستاهل قاعة تليق فيها</h1>
+      <p>قاعة كريستال في حي نمار على الدائري الجنوبي. قسم للرجال وقسم للنساء وصالة طعام، وضيافة وتنسيق من فريق القاعة من أول الترتيبات لآخر ضيف.</p>
+      <div class="acts">
+        <a class="btn btn-gold" href="https://wa.me/966535550081?text=السلام عليكم، أبغى أحجز معاينة لقاعة كريستال" target="_blank" rel="noopener">احجز معاينة</a>
+        <a class="btn btn-line" href="#halls">شوف القاعات</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="facts">
+    <div class="wrap">
+      <div class="fact"><b>قسمين منفصلين</b><span>رجال ونساء، كل قسم بمدخله</span></div>
+      <div class="fact"><b>١٠٠ – ٢٥٠ ضيف</b><span>سعة كل قسم تقريبًا</span></div>
+      <div class="fact"><b>صالة طعام</b><span>بوفيه عشاء وقهوة وشاي</span></div>
+      <div class="fact"><b>١ ظهرًا – ١١ مساءً</b><span>مواعيد الاستقبال والحفلات</span></div>
+    </div>
+  </div>
+
+  <section id="halls">
+    <div class="wrap">
+      <div class="head reveal">
+        <span class="kicker">القاعات</span>
+        <h2>ثلاث مساحات، حفلة واحدة مرتبة</h2>
+        <p>القاعة مقسومة بحيث كل قسم ياخذ راحته، وفي نفس الوقت تكون المناسبة وحدة ومترابطة.</p>
+      </div>
+      <div class="halls">
+        <article class="hall reveal">
+          <img src="6-h-majlis.jpg" alt="قسم الرجال">
+          <div class="hall-body">
+            <span class="hall-tag">قسم الرجال</span>
+            <h3>مجلس واسع وقهوجيين</h3>
+            <p>جلسة عربية مريحة، قهوة وشاي يتجددون على الطاولات، ومكان مجهز لاستقبال الضيوف والمناسبات المختصرة.</p>
+          </div>
+        </article>
+        <article class="hall reveal">
+          <img src="5-h-hero.jpg" alt="قسم النساء">
+          <div class="hall-body">
+            <span class="hall-tag">قسم النساء</span>
+            <h3>مسرح وتنسيق وإضاءة</h3>
+            <p>تنسيق كامل للقاعة، إضاءة مجهزة، ومكان للكوافير والتصوير، ومشرفة قاعة مع الفريق خلال الحفل.</p>
+          </div>
+        </article>
+        <article class="hall reveal">
+          <img src="7-h-food.jpg" alt="صالة الطعام والبوفيه">
+          <div class="hall-body">
+            <span class="hall-tag">صالة الطعام</span>
+            <h3>بوفيه عشاء وضيافة</h3>
+            <p>صالة طعام منفصلة عن مجلس الضيوف، بوفيه عشاء وبوفيه نسائي، وتُنظف بين الأقسام قبل دخول الطرف الثاني.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="head reveal">
+        <span class="kicker">الخدمات</span>
+        <h2>اللي يجي مع الحجز</h2>
+        <p>الشغل الأساسي على فريق القاعة، عشان تتفرغ لضيوفك في ليلتك.</p>
+      </div>
+      <div class="srv-grid">
+        <div class="srv reveal">
+          <h3><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 20h16M6 20V9l6-5 6 5v11"/></svg> تنسيق القاعة</h3>
+          <p>تنسيق المداخل والمسرح والطاولات على ذوقك، وتعديلات لين توصل للشكل اللي في بالك.</p>
+        </div>
+        <div class="srv reveal">
+          <h3><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3v3M5 8h14l-2 9H7L5 8zM8 17v3M16 17v3"/></svg> ضيافة وبوفيه</h3>
+          <p>قهوة وشاي وعصائر تتجدد طول الحفل، وبوفيه عشاء، وبوفيه نسائي منفصل.</p>
+        </div>
+        <div class="srv reveal">
+          <h3><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg> إضاءة وصوت</h3>
+          <p>إضاءة مجهزة للقاعة والمسرح، وصوتيات للدخول والتوزيعات.</p>
+        </div>
+        <div class="srv reveal">
+          <h3><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 6h16v12H4z"/><path d="M9 6V4h6v2"/></svg> فريق خدمة</h3>
+          <p>مشرفة قاعة، مضيفات، قهوجيين، ومسؤولة عن تنظيم دخول الضيوف.</p>
+        </div>
+        <div class="srv reveal">
+          <h3><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="7" width="18" height="12" rx="2"/><circle cx="12" cy="13" r="3"/><path d="M8 7l1.5-2h5L16 7"/></svg> تصوير ودخول العروس</h3>
+          <p>مكان مجهز للتصوير ودخول العروس، والتنسيق مع الدي جي والمنسقة.</p>
+        </div>
+        <div class="srv reveal">
+          <h3><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 20V9l9-5 9 5v11"/><path d="M9 20v-6h6v6"/></svg> مواقف ومداخل</h3>
+          <p>مواقف للضيوف، ومداخل منفصلة للرجال والنساء، ومواقف مخصصة لذوي الإعاقة.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <div class="head reveal">
+            <span class="kicker">المعرض</span>
+            <h2>شوف القاعة قبل تحجز</h2>
+            <p>الصور من القاعة، وأفضل شي تشوفها على الطبيعة. نستقبلك للمعاينة في أي يوم من ١ ظهرًا لين ١١ مساءً.</p>
+          </div>
+          <div class="gal2 reveal">
+            <figure><img src="5-h-hero.jpg" alt="القاعة الرئيسية"></figure>
+            <figure><img src="6-h-majlis.jpg" alt="قسم الرجال"></figure>
+            <figure><img src="7-h-food.jpg" alt="صالة الطعام"></figure>
+          </div>
+        </div>
+        <aside class="panel reveal">
+          <span class="kicker" style="color:var(--gold-soft)">الحجز</span>
+          <h2>قول لنا التاريخ وعدد الضيوف</h2>
+          <p>نرد عليك بالمتاح والسعر، ونحدد لك موعد معاينة. الحجز يكون بعد المعاينة والتأكيد.</p>
+          <div class="rows">
+            <div class="row"><b>التواريخ</b><span>المواسم تنحجز بدري، خصوصًا الخميس والجمعة والأعياد</span></div>
+            <div class="row"><b>السعة</b><span>من ١٠٠ إلى ٢٥٠ ضيف تقريبًا لكل قسم</span></div>
+            <div class="row"><b>المناسبات</b><span>زفاف، ملكة، تخرج، أعياد ميلاد، مناسبات عائلية واجتماعات</span></div>
+            <div class="row"><b>المعاينة</b><span>يوميًا من ١ ظهرًا إلى ١١ مساءً</span></div>
+          </div>
+          <div style="margin-top:28px;display:flex;gap:10px;flex-wrap:wrap">
+            <a class="btn btn-gold" href="https://wa.me/966535550081?text=السلام عليكم، أبغى أحجز قاعة كريستال. التاريخ: %D8%8C عدد الضيوف:" target="_blank" rel="noopener">واتساب الحجز</a>
+            <a class="btn btn-line" href="tel:+966535550081">اتصال</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="wrap">
+      <div class="head reveal">
+        <span class="kicker">التقييمات</span>
+        <h2>كلام الضيوف عن القاعة</h2>
+        <div class="score">
+          <b>٤٫٣</b>
+          <span>من أكثر من ألف تقييم على خرائط جوجل — قاعة كريستال للإحتفالات والمناسبات</span>
+        </div>
+      </div>
+      <div class="revs">
+        <div class="rev reveal">
+          <div class="stars">★★★★★</div>
+          <p>«القاعة تجنن وحلوة ونظيفة وخدماتها فندقية، والبوفيه شغل نظيف ولذيذ وفخم، وطاقم العمل كلهم من أروع ما يكون أخلاق وذوق وابتسامة»</p>
+          <cite>تقييم على خرائط جوجل</cite>
+        </div>
+        <div class="rev reveal">
+          <div class="stars">★★★★★</div>
+          <p>«الخدمة ممتازة جدًا والصبابين متواجدين، وكل شوي أحد يجي يقهويك، وطعم القهوة مميز غير الشاي والنعناع والعصير»</p>
+          <cite>تقييم على خرائط جوجل</cite>
+        </div>
+        <div class="rev reveal">
+          <div class="stars">★★★★★</div>
+          <p>«حجزت عندهم وكانوا يبيضون الوجه من فخامة القاعة والتعامل والعشاء والقهوة، وتنسيق القاعة رائع ويتقبلون التعديلات بصدر رحب»</p>
+          <cite>تقييم على خرائط جوجل</cite>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap faq">
+      <div class="head reveal">
+        <span class="kicker">أسئلة تتكرر</span>
+        <h2>قبل ما تحجز</h2>
+      </div>
+      <div class="reveal">
+        <details open>
+          <summary>كم عدد الضيوف اللي تستوعبهم القاعة؟</summary>
+          <p>حوالي ١٠٠ إلى ٢٥٠ ضيف لكل قسم، والصالة تناسب المناسبات العائلية والمختصرة أكثر من الأعراس الكبيرة جدًا. قول لنا العدد ونحدد لك القسم المناسب.</p>
+        </details>
+        <details>
+          <summary>هل قسم الرجال وقسم النساء منفصلين؟</summary>
+          <p>نعم، قسمين منفصلين بمداخل مستقلة، وصالة طعام تُجهز وتُنظف بين الأقسام.</p>
+        </details>
+        <details>
+          <summary>هل التصوير والدي جي مسموح من خارج القاعة؟</summary>
+          <p>القاعة تنسق معك بخصوص التصوير والدي جي. كلمنا على واتساب وقول لنا احتياجك ونوضح لك الشروط.</p>
+        </details>
+        <details>
+          <summary>كيف أحجز وكيف أدفع؟</summary>
+          <p>الحجز يكون بعد المعاينة وتأكيد التاريخ. الدفعة وموعدها يتفق عليها وقت الحجز، وكل شي يوثق في ورقة الحجز.</p>
+        </details>
+        <details>
+          <summary>هل فيه مواقف للسيارات؟</summary>
+          <p>نعم، فيه مواقف للضيوف ومواقف مخصصة لذوي الإعاقة، والموقع على الطريق الدائري الجنوبي الفرعي بحي نمار.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="loc" id="location">
+    <div class="wrap">
+      <div>
+        <span class="kicker" style="color:var(--gold-soft)">الموقع والتواصل</span>
+        <h2>وين نلقى القاعة</h2>
+        <p>حي نمار، على الطريق الدائري الجنوبي الفرعي، قبل قصر الفيصل وقريب من بحيرة سد نمار.</p>
+        <div class="rows">
+          <div class="row"><b>العنوان</b><span>الرياض — حي نمار — الطريق الدائري الجنوبي الفرعي</span></div>
+          <div class="row"><b>الجوال</b><span><a href="tel:+966535550081">٠٥٣ ٥٥٥ ٠٠٨١</a> (اتصال وواتساب)</span></div>
+          <div class="row"><b>المواعيد</b><span>يوميًا من ١:٠٠ ظهرًا إلى ١١:٠٠ مساءً</span></div>
+          <div class="row"><b>الإيميل</b><span><a href="mailto:afqalmkarm@gmail.com">afqalmkarm@gmail.com</a></span></div>
+        </div>
+        <div style="margin-top:28px;display:flex;gap:10px;flex-wrap:wrap">
+          <a class="btn btn-gold" href="https://wa.me/966535550081?text=السلام عليكم، أبغى أستفسر عن حجز قاعة كريستال" target="_blank" rel="noopener">راسلنا واتساب</a>
+          <a class="btn btn-line" href="https://maps.google.com/?q=%D9%82%D8%A7%D8%B9%D8%A9+%D9%83%D8%B1%D9%8A%D8%B3%D8%AA%D8%A7%D9%84+%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6+%D9%86%D9%85%D8%A7%D8%B1" target="_blank" rel="noopener">افتح الموقع على الخريطة</a>
+        </div>
+      </div>
+      <div class="mapbox">
+        <b>قبل ما تجي</b>
+        <span>
+          القاعة على الدائري الجنوبي الفرعي بحي نمار، والدخول من الشارع الرئيسي.
+          اتصل قبل المعاينة عشان نتأكد إن القاعة فاضية وما فيها مناسبة.
+        </span>
+        <div style="margin-top:18px">
+          <a class="btn btn-line" href="tel:+966535550081">اتصل الآن</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="yr">2026</span> قاعة كريستال للإحتفالات والمناسبات — الرياض</span>
+    <span>حي نمار · الطريق الدائري الجنوبي الفرعي</span>
+  </div>
+</footer>
+
+<a class="float-wa" href="https://wa.me/966535550081?text=السلام عليكم، أبغى أستفسر عن قاعة كريستال" target="_blank" rel="noopener" aria-label="واتساب">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.8 14.03c-.24.68-1.4 1.3-1.93 1.35-.53.05-1.02.24-3.45-.72-2.93-1.16-4.77-4.18-4.91-4.37-.14-.19-1.16-1.55-1.16-2.95s.73-2.09 1-2.38c.26-.29.58-.36.77-.36.19 0 .38 0 .55.01.18.01.41-.07.64.49.24.58.8 1.98.87 2.12.07.14.12.31.02.5-.1.19-.15.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.29-.12.58.17.29.75 1.23 1.6 1.99 1.1.98 2.02 1.28 2.31 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.64-.14.26.1 1.66.78 1.94.92.29.14.48.21.55.33.07.12.07.7-.17 1.38z"/></svg>
+</a>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  var burger = document.getElementById('burger'), drawer = document.getElementById('drawer');
+  burger.addEventListener('click', function(){
+    var open = drawer.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  drawer.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ drawer.classList.remove('open'); }); });
+  var items = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, {threshold:.08});
+    items.forEach(function(el){ io.observe(el); });
+  }
+  setTimeout(function(){ items.forEach(function(el){ el.classList.add('in'); }); }, 1200);
+</script>
+</body>
+</html>
